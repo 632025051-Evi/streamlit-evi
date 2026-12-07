@@ -227,11 +227,19 @@ if menu == "🏠 Dashboard Beranda":
     
     st.write("Platform eksperimen interaktif untuk Regresi, Klasifikasi, Clustering, Benchmark Model, dan integrasi Database.")
     st.markdown("---")
-    col1, col2, col3, col4 = st.columns(4)
-    with col1: st.markdown("""<div class="custom-card" style="border-top: 4px solid #8b5cf6;"><h4 style='color: #8b5cf6;'>📈 Regresi</h4><p style='font-size:14px; color:#64748b;'>Analisis prediksi nilai kontinu.</p></div>""", unsafe_allow_html=True)
-    with col2: st.markdown("""<div class="custom-card" style="border-top: 4px solid #ec4899;"><h4 style='color: #ec4899;'>🎯 Klasifikasi</h4><p style='font-size:14px; color:#64748b;'>Analisis prediksi kelas diskrit.</p></div>""", unsafe_allow_html=True)
-    with col3: st.markdown("""<div class="custom-card" style="border-top: 4px solid #06b6d4;"><h4 style='color: #06b6d4;'>🩺 Benchmark</h4><p style='font-size:14px; color:#64748b;'>Komparasi 10 model Breast Cancer.</p></div>""", unsafe_allow_html=True)
-    with col4: st.markdown("""<div class="custom-card" style="border-top: 4px solid #f59e0b;"><h4 style='color: #f59e0b;'>🗄️ Database</h4><p style='font-size:14px; color:#64748b;'>Integrasi penyimpanan MongoDB.</p></div>""", unsafe_allow_html=True)
+    
+    # --- KARTU DASHBOARD (SEKARANG ADA 5 KARTU) ---
+    col1, col2, col3, col4, col5 = st.columns(5)
+    with col1: 
+        st.markdown("""<div class="custom-card" style="border-top: 4px solid #8b5cf6;"><h4 style='color: #8b5cf6;'>📈 Regresi</h4><p style='font-size:14px; color:#64748b;'>Analisis prediksi nilai kontinu.</p></div>""", unsafe_allow_html=True)
+    with col2: 
+        st.markdown("""<div class="custom-card" style="border-top: 4px solid #ec4899;"><h4 style='color: #ec4899;'>🎯 Klasifikasi</h4><p style='font-size:14px; color:#64748b;'>Analisis prediksi kelas diskrit.</p></div>""", unsafe_allow_html=True)
+    with col3: 
+        st.markdown("""<div class="custom-card" style="border-top: 4px solid #06b6d4;"><h4 style='color: #06b6d4;'>🔵 Clustering</h4><p style='font-size:14px; color:#64748b;'>Pengelompokan data tanpa label.</p></div>""", unsafe_allow_html=True)
+    with col4: 
+        st.markdown("""<div class="custom-card" style="border-top: 4px solid #f59e0b;"><h4 style='color: #f59e0b;'>🩺 Benchmark</h4><p style='font-size:14px; color:#64748b;'>Komparasi 10 model Breast Cancer.</p></div>""", unsafe_allow_html=True)
+    with col5: 
+        st.markdown("""<div class="custom-card" style="border-top: 4px solid #10b981;"><h4 style='color: #10b981;'>🗄️ Database</h4><p style='font-size:14px; color:#64748b;'>Integrasi penyimpanan MongoDB.</p></div>""", unsafe_allow_html=True)
 
 elif menu == "📈 Regresi Linear":
     st.markdown('<div class="header-title">📈 Regresi Linear</div>', unsafe_allow_html=True)
